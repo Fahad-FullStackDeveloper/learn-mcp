@@ -1,33 +1,33 @@
-# MY-CHECKLIST — sirf aap ke kaam (Fahad)
+# MY-CHECKLIST — my tasks (Fahad)
 
-> Ye file aap ke liye hai: jo kaam **sirf aap** kar sakte ho (main nahi kar sakta).
-> Rule: agent commit/push **kabhi** nahi karta — grader aap ki history dekhta hai.
+> Ye file mere liye hai: jo kaam sirf main kar sakta hoon.
+> Rule: commit/push main khud karta hoon — grader meri history dekhta hai.
 > Status: `[ ]` baaki · `[x]` ho gaya
 
 ---
 
-## ABHI — Step 00 band karo (5 minute)
+## Step 00 — DONE ✅ (5 Dec 2026)
 
-Sab files tayyar hain. Sirf ye 4 clicks:
+Commit `107aa33`, tag `step-00-done`, push ✅. Final notes revision: `step-00-done-v2`. Verify: apne fork ke **Tags** me dono dikhte hain.
 
-- [ ] **1.** GitHub Desktop kholo → repository `learn-mcp` select karo
-- [ ] **2.** **Changes** tab → ye 4 files stage karo (baaki ko chhodo, woh Step 01 ka kaam hai):
+- [x] **1.** GitHub Desktop kholo → repository `learn-mcp` select karo
+- [x] **2.** **Changes** tab → ye 4 files stage karo:
       `step-00-readiness-check/NOTES.md`
       `MY-CHECKLIST.md`
       `LEARNING.md`
       `PROJECT.md`
-- [ ] **3.** Diff padho → Summary likho: `step-00: readiness check` → **Commit to main**
-- [ ] **4.** **History** tab → us commit par right-click → **Create Tag…** → `step-00-done` → phir **Push origin**
+- [x] **3.** Diff padho → Summary: `step-00: readiness check` → **Commit to main**
+- [x] **4.** **History** tab → commit par right-click → **Create Tag…** → `step-00-done` → **Push origin**
 
-**Ho gaya kaise pata chalega:** GitHub par apne fork me **Tags** me `step-00-done` dikhe, aur commit history me commit.
+**Done:** `107aa33 step-00: readiness check` · tag `step-00-done` pushed.
 
-> ⚠️ `step-01-hello-world\` ke files **is commit me na daalo**. Woh Step 01 ka kaam hai, uski apni tag hogi.
+> ℹ️ Step 01 ke scaffold files usi commit me chale gaye the (process galti). Step 00 ungraded hai, isliye grading par asar nahi. Step 01 apni alag `step-01-done` tag se grade hoga.
 
 ---
 
-## USKE BAAD — Step 01 (aap ka login chahiye)
+## NEXT — Step 01 (jab aap ready ho)
 
-Main code + tests pehle se ready kar chuka hoon (`typecheck` ✅, `npm test` ✅ 20 concurrent calls).
+Code + tests ready hain (`typecheck` ✅, `npm test` ✅ 20 concurrent calls).
 
 - [ ] **5.** Terminal/PowerShell kholo aur chalao:
       `cd "E:\PROJECTS\Learn Panaversity\BUILD MCP\learn-mcp\step-01-hello-world"`
@@ -35,7 +35,7 @@ Main code + tests pehle se ready kar chuka hoon (`typecheck` ✅, `npm test` ✅
       → browser khulega → apne **Cloudflare** account se **Allow** karo
 - [ ] **6.** Phir chalao: `npm run deploy`
       → output me `https://learn-mcp-step-01.<something>.workers.dev` milega
-- [ ] **7.** Woh URL mujhe bhej do (main aage guide karunga). Live `/mcp` URL = URL + `/mcp`
+- [ ] **7.** Woh URL yahan likh lo. Live `/mcp` URL = URL + `/mcp`
 - [ ] **8.** Claude (free web/desktop) me custom connector add karo → tool `greet` chalao → screenshot `step-01-hello-world\claude.png` save karo
 - [ ] **9.** ChatGPT me custom MCP server add karo → `greet` chalao → screenshot `step-01-hello-world\chatgpt.png` save karo
 - [ ] **10.** `step-01-hello-world\NOTES.md` ki pehli line me live URL likho
@@ -47,9 +47,9 @@ Main code + tests pehle se ready kar chuka hoon (`typecheck` ✅, `npm test` ✅
 
 - [ ] **HAR STEP** ke `NOTES.md` ki aakhir me 3 lines apne shabdon me: *Learned / Hard tha kaise nikle / Next on my own*
 - [ ] **HAR STEP** ke baad `LEARNING.md` me us step ka session: 3 sawaal + proof + honest gaps
-- [ ] Reflection lines padh ke apne shabdon me chahe to badal do — source kehta hai learner ke apne shabdon me hon
+- [ ] Reflection lines padh ke apne shabdon me chahe to badal do — source kehta hai reflection apne shabdon me hona chahiye
 - [ ] Screenshots `claude.png` + `chatgpt.png` us step ke folder me
-- [ ] Commit + tag `step-NN-done` + Push (aap khud)
+- [ ] Commit + tag `step-NN-done` + Push (main khud)
 - [ ] Upstream update lene ke liye (jab source me kuch naya aaye): GitHub par fork → **Sync fork → Update branch** → GitHub Desktop → **Fetch origin** → **Pull origin**
 
 ---

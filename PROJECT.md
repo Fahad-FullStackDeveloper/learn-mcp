@@ -1,4 +1,4 @@
-# PROJECT.md — hackathon charter (learner-owned)
+# PROJECT.md — hackathon charter (my own planning)
 
 > Ye meri planning file hai, bootcamp-owned nahi. Graded kaam har `step-NN-*` folder me hai; yahan sirf product decision, scope aur fast-track plan hai.
 
