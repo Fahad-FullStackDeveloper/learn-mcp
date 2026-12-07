@@ -1,6 +1,6 @@
 # Step 01 — Hello World (notes)
 
-Live MCP URL: _pending deployment_
+Live MCP URL: https://learn-mcp-step-01.fahadyousufkhakwani.workers.dev/mcp
 
 ## Kya banaya
 
@@ -53,8 +53,12 @@ server module scope me bana hota to naam mix ho jate.
 - [ ] Reflection: Learned / Hard / Next on my own
 - [ ] Tag `step-01-done`, push (aap khud, GitHub Desktop me)
 
+Practice: 1 B, 2 D, 3 A, 4 C, 5 A, 6 C, 7 B, 8 D, 9 B, 10 C
+
 ## Reflection
 
-1. Learned: …
-2. Hard / how I got past it: …
-3. Next on my own: …
+1. Learned: Main seekha ke remote MCP server kaise banata hai, Wrangler se deploy karta hai, aur Claude aur ChatGPT mein custom connector ke zariye connect karta hai. Streamable HTTP par `/mcp` sahi kaam karta hai aur server stateless hota hai.
+
+2. Hard / kaise nikla: Claude free plan mein sirf ek custom connector ban sakta hai, aur pehle se "zia tutor ai" connector laga tha. Mainne apni 2nd Claude ID par clear kiya phir apna MCP server connect kiya. Ye thoda hard tha lekar nikla gaya.
+
+3. Agli baar khud: Main Step 02 shuru karunga — Step 01 code copy karke `list_notes`, `get_note`, `create_note`, `delete_note` tools banaya, phir `npm run typecheck` aur `npm test` karke deploy karunga. Practice MCQs thode hard samajh aaye, halanki answers solve hain; agli baar book section pehle padhunga phir jawab dena shuru karunga.
